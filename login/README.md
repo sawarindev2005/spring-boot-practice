@@ -96,3 +96,19 @@ login.js  --POST /api/auth/login-->  AuthController.login()
 2. เพิ่ม API เปลี่ยนรหัสผ่าน `POST /api/auth/change-password`
 3. เปลี่ยนจาก H2 เป็น MySQL / PostgreSQL (แก้แค่ pom.xml + application.properties)
 4. ขั้นต่อไป: ลองใช้ **Spring Security** เต็มรูปแบบ หรือเปลี่ยนจาก session เป็น **JWT**
+
+## Frontend (React + Vite)
+
+อยู่ในโฟลเดอร์ `frontend/` (หน้า HTML เดิมใน `src/main/resources/static/` ยังอยู่ไว้เทียบ)
+
+```powershell
+# terminal 1: backend (พอร์ต 8080)
+./mvnw spring-boot:run
+
+# terminal 2: frontend (พอร์ต 5173, proxy /api ไป 8080)
+cd frontend
+npm install
+npm run dev
+```
+
+เปิด http://localhost:5173
