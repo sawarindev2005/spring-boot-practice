@@ -1,0 +1,3 @@
+# ตัวอย่าง: คัดลอกไฟล์นี้เป็น application-local.properties แล้วใส่ค่าจริง
+spring.datasource.username=login
+spring.datasource.password=ใส่รหัสผ่านของคุณ
